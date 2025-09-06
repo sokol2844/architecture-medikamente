@@ -1,0 +1,139 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.15 Chrome/134.0.6998.205 Electron/35.2.1 Safari/537.36" version="26.2.15">
+  <diagram name="Page-1" id="KLhVLWVqwOK1GgLoWGtR">
+    <mxGraphModel dx="2066" dy="1209" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xstISMpfVo_xGfjGGQwA-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xstISMpfVo_xGfjGGQwA-1" target="xstISMpfVo_xGfjGGQwA-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-9" value="Передача данных: ФИО, дата рождения,&lt;br&gt;номер телефона, эл. почта" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-8">
+          <mxGeometry x="0.2333" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-1" value="Клиент" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="130" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xstISMpfVo_xGfjGGQwA-3" target="xstISMpfVo_xGfjGGQwA-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-14" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-13">
+          <mxGeometry x="-0.0667" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-16" value="Ручная обработка данных&amp;nbsp;&lt;br&gt;и занесение их в файл" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-13">
+          <mxGeometry x="-0.037" y="4" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-3" value="Сотрудник ресепшн" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="130" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-12" value="Exсel" style="whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="810" y="140" width="70" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-17" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Регистрация пациента&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="90" y="60" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xstISMpfVo_xGfjGGQwA-32" target="xstISMpfVo_xGfjGGQwA-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-31" value="Рассказывает о своих симптомах&lt;br&gt;и заболеваниях" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-30">
+          <mxGeometry x="0.2333" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-32" value="Клиент" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="510" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xstISMpfVo_xGfjGGQwA-36" target="xstISMpfVo_xGfjGGQwA-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-34" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-33">
+          <mxGeometry x="-0.0667" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-35" value="Вручную редактирует данные&lt;br&gt;о состоянии пациента&lt;br&gt;в своем журнале" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-33">
+          <mxGeometry x="-0.037" y="4" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-36" value="Доктор" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="510" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-37" value="Журнал доктора&lt;br&gt;Excel" style="whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="840" y="520" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-38" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Прием у врача&lt;/b&gt;&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="100" y="340" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="xstISMpfVo_xGfjGGQwA-39" target="xstISMpfVo_xGfjGGQwA-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-47" value="Вносит данные пациента в журнал" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-46">
+          <mxGeometry x="-0.1346" y="2" relative="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-39" value="Сотрудник ресепшн" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="360" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="xstISMpfVo_xGfjGGQwA-32" target="xstISMpfVo_xGfjGGQwA-39">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="115" y="400" />
+              <mxPoint x="495" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-45" value="Записывается на прием" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-44">
+          <mxGeometry x="0.044" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-48" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Оплата услуг&lt;/b&gt;&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="105" y="700" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-53" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xstISMpfVo_xGfjGGQwA-49" target="xstISMpfVo_xGfjGGQwA-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-54" value="Оплата" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-53">
+          <mxGeometry x="-0.22" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-49" value="Клиент" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="810" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-56" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xstISMpfVo_xGfjGGQwA-52" target="xstISMpfVo_xGfjGGQwA-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-57" value="Вводит сумму" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-56">
+          <mxGeometry x="-0.025" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-52" value="Кассир" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="340" y="810" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-59" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="xstISMpfVo_xGfjGGQwA-55" target="xstISMpfVo_xGfjGGQwA-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-60" value="Информация о принятии&lt;br&gt;денежных средств" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="xstISMpfVo_xGfjGGQwA-59">
+          <mxGeometry x="-0.0583" y="-3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-55" value="ККМ" style="whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="610" y="825" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xstISMpfVo_xGfjGGQwA-58" value="1С Бухгалтерия" style="whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="970" y="825" width="120" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
