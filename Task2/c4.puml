@@ -1,0 +1,39 @@
+@startuml
+!include <C4/C4_Context>
+
+Person(doctor, "Врач", "") 
+Person(administrator, "Сотрудник ресепшн", "") 
+Person(client, "Клиент", "")
+Person(analyst, "Аналитик", "")
+Person(cashier, "Кассир", "")
+
+System_Boundary(MainSystem, "Медикаменте", ""){
+    System(client_portal, "Портал для клиентов")
+    System(admin_portal, "Портал для сотрудников")
+    System(keyCloack, "KeyCloack")
+    System(crm, "CRM")
+    System(payment, "Платежный сервис")
+    System(dataLake, "Data Lake")
+}
+
+
+
+
+Rel(client, client_portal, "")
+Rel(administrator, admin_portal, "")
+Rel(doctor, admin_portal, "")
+
+Rel(client_portal, keyCloack, "")
+
+
+
+Rel(keyCloack, crm, "")
+Rel(admin_portal, crm, "")
+Rel(payment, crm, "")
+
+Rel(cashier, payment, "")
+Rel(crm, dataLake, "")
+Rel(analyst, dataLake, "")
+
+
+@enduml
